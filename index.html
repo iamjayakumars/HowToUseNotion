@@ -1,61 +1,453 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="" />
-        <meta name="author" content="" />
-        <title>Coming Soon - How To Use Notion</title>
-        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
-        <!-- Font Awesome icons (free version)-->
-        <script src="https://use.fontawesome.com/releases/v5.15.3/js/all.js" crossorigin="anonymous"></script>
-        <!-- Google fonts-->
-        <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:200,200i,300,300i,400,400i,600,600i,700,700i,900,900i" rel="stylesheet" />
-        <link href="https://fonts.googleapis.com/css?family=Merriweather:300,300i,400,400i,700,700i,900,900i" rel="stylesheet" />
-        <!-- Core theme CSS (includes Bootstrap)-->
-        <link href="css/styles.css" rel="stylesheet" />
-    </head>
-    <body>
-        <div class="overlay"></div>
-        <video playsinline="playsinline" autoplay="autoplay" muted="muted" loop="loop"><source src="assets/mp4/bg.mp4" type="video/mp4" /></video>
-        <div class="masthead">
-            <div class="masthead-bg"></div>
-            <div class="container h-100">
-                <div class="row h-100">
-                    <div class="col-12 my-auto">
-                        <div class="masthead-content text-white py-5 py-md-0">
-                            <h1 class="mb-4"><font color = "yellow">HowToUseNotion</font></h1>
-                            <h1 class="mb-3">Coming Soon!</h1>
-                            <p class="mb-5">
-                                We're working hard to finish the development of this site. <br>
-                                <br>
-                                <a href="https://gumroad.com/howtousenotion" target="_blank"> &nbsp; &nbsp;  Click Here to Download Notion Templates &nbsp; &nbsp;  </a>
-                                <br>
-                                <br>For further contact email us :                                 <strong>
-                                    <font color="yellow"> iamjayakumars@gmail.com                                    </font>
-                                </strong><br>
-                            </p>
-                        </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Use Notion — Structured Clarity for Every Craft</title>
+  <meta name="description" content="A modern, minimalistic guide and template hub for using Notion across disciplines: Students, Professionals, Medical, Product Managers, Software Engineers, Developers, and Researchers.">
+  <meta property="og:title" content="How to Use Notion — Structured Clarity for Every Craft">
+  <meta property="og:description" content="Role-specific Notion systems, workflows, and ready-to-duplicate templates on Gumroad.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="How to Use Notion Home">
+        <img src="assets/favicon.svg" alt="" class="brand-mark" width="28" height="28">
+        <span>How to Use Notion</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#roles">Roles</a>
+        <a href="#features">Notion Features</a>
+        <a href="#method">Method</a>
+        <a href="#templates">Templates</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://howtousenotion.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          Get Templates ↗
+        </a>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+      <a href="#roles">Roles</a>
+      <a href="#features">Notion Features</a>
+      <a href="#method">Method</a>
+      <a href="#templates">Templates</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://howtousenotion.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+        Get Templates on Gumroad ↗
+      </a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-eyebrow">
+            <span class="hero-dot" aria-hidden="true"></span>
+            <span class="mono-label">Role-based Notion Systems</span>
+          </div>
+          <h1 class="hero-title">
+            Notion, structured for how you <em>actually</em> work.
+          </h1>
+          <p class="hero-subtitle">
+            Stop fighting blank pages. Explore minimal, battle-tested Notion architectures tailored for students, clinicians, engineers, product managers, and builders.
+          </p>
+          <div class="hero-ctas">
+            <a href="https://howtousenotion.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Browse Gumroad Store ↗
+            </a>
+            <a href="#roles" class="btn btn-secondary">
+              Explore by Role ↓
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Hero Slash Command Card -->
+        <div class="slash-card" aria-label="Quick role command menu">
+          <div class="slash-header">
+            <div class="slash-prompt">
+              <span>/</span><span>workspace</span><span class="slash-cursor" aria-hidden="true"></span>
             </div>
+            <span class="mono-label">Select a role</span>
+          </div>
+          <div class="slash-list" id="hero-slash-list">
+            <button type="button" class="slash-item is-highlighted" data-role="students">
+              <div class="slash-item-left">
+                <span class="slash-icon">🎓</span>
+                <div>
+                  <div class="slash-name">Students</div>
+                  <div class="slash-desc">Courses, spaced repetition &amp; GPA tracker</div>
+                </div>
+              </div>
+              <span class="slash-tag">/student</span>
+            </button>
+            <button type="button" class="slash-item" data-role="medical">
+              <div class="slash-item-left">
+                <span class="slash-icon">🩺</span>
+                <div>
+                  <div class="slash-name">Medical</div>
+                  <div class="slash-desc">Rotations, board Q-bank &amp; pharm wiki</div>
+                </div>
+              </div>
+              <span class="slash-tag">/medical</span>
+            </button>
+            <button type="button" class="slash-item" data-role="pm">
+              <div class="slash-item-left">
+                <span class="slash-icon">🧭</span>
+                <div>
+                  <div class="slash-name">Product Managers</div>
+                  <div class="slash-desc">PRDs, RICE scoring &amp; sprint roadmaps</div>
+                </div>
+              </div>
+              <span class="slash-tag">/product</span>
+            </button>
+            <button type="button" class="slash-item" data-role="swe">
+              <div class="slash-item-left">
+                <span class="slash-icon">⚙️</span>
+                <div>
+                  <div class="slash-name">Software Engineers</div>
+                  <div class="slash-desc">ADRs, RFCs &amp; incident postmortems</div>
+                </div>
+              </div>
+              <span class="slash-tag">/engineer</span>
+            </button>
+            <button type="button" class="slash-item" data-role="developers">
+              <div class="slash-item-left">
+                <span class="slash-icon">⌨️</span>
+                <div>
+                  <div class="slash-name">Developers &amp; Builders</div>
+                  <div class="slash-desc">Snippet vaults, ship logs &amp; runbooks</div>
+                </div>
+              </div>
+              <span class="slash-tag">/dev</span>
+            </button>
+          </div>
         </div>
-        <div class="social-icons">
-            <ul class="list-unstyled text-center mb-0">
-                <li class="list-unstyled-item">
-                    <a href="https://twitter.com/HowToUseNotion"  target="_blank"><i class="fab fa-twitter"></i></a>
-                </li>
-                <li class="list-unstyled-item">
-                    <a href="http://instagram.com/HowToUseNotion" target="_blank"><i class="fab fa-instagram"></i></a>
-                </li>
-            </ul>
+      </div>
+    </section>
+
+    <!-- Role Explorer Section -->
+    <section id="roles" class="section section-border">
+      <div class="container">
+        <div class="section-header">
+          <span class="mono-label">01 / Role Playbooks</span>
+          <h2 class="section-title">Choose your discipline. See the system.</h2>
+          <p class="section-subtitle">
+            Every profession thinks in different primitives. Pick a category below to inspect its core Notion databases, daily workflows, and live workspace preview.
+          </p>
         </div>
-        <!-- Bootstrap core JS-->
-        <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.bundle.min.js"></script>
-        <!-- Core theme JS-->
-        <script src="js/scripts.js"></script>
-    </body>
+
+        <!-- Role Tabs -->
+        <div class="role-tabs" role="tablist" aria-label="Notion categories by role" id="role-tabs">
+          <button type="button" class="role-tab is-active" role="tab" aria-selected="true" data-role="students">🎓 Students</button>
+          <button type="button" class="role-tab" role="tab" aria-selected="false" data-role="professionals">💼 Professionals</button>
+          <button type="button" class="role-tab" role="tab" aria-selected="false" data-role="medical">🩺 Medical</button>
+          <button type="button" class="role-tab" role="tab" aria-selected="false" data-role="pm">🧭 Product Managers</button>
+          <button type="button" class="role-tab" role="tab" aria-selected="false" data-role="swe">⚙️ Software Engineers</button>
+          <button type="button" class="role-tab" role="tab" aria-selected="false" data-role="developers">⌨️ Developers</button>
+          <button type="button" class="role-tab" role="tab" aria-selected="false" data-role="researchers">🔬 Researchers</button>
+          <button type="button" class="role-tab" role="tab" aria-selected="false" data-role="creators">✍️ Creators &amp; Freelancers</button>
+        </div>
+
+        <!-- Interactive Explorer Panel -->
+        <div class="explorer-layout" aria-live="polite">
+          <!-- Left: Role Details -->
+          <div class="role-detail-panel">
+            <div>
+              <div class="role-badge" id="role-badge">Academic OS</div>
+              <h3 class="role-heading" id="role-heading">Notion for Students</h3>
+              <p class="role-summary" id="role-summary"></p>
+
+              <div class="role-workflows-title">Core Workflows</div>
+              <ul class="role-workflows" id="role-workflows"></ul>
+
+              <div class="role-workflows-title">Notion Primitives Used</div>
+              <div class="role-blocks" id="role-blocks"></div>
+            </div>
+
+            <div>
+              <a href="https://howtousenotion.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-accent" id="role-cta">
+                Get Student System on Gumroad ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: Live Notion Page Preview -->
+          <div class="notion-preview" aria-label="Live Notion workspace preview">
+            <div class="notion-topbar">
+              <div class="notion-breadcrumb" id="preview-breadcrumb">
+                <span>Workspace</span>
+                <span>/</span>
+                <span>Academic Hub</span>
+              </div>
+              <div class="notion-window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+            <div class="notion-canvas">
+              <div class="notion-page-title">
+                <span id="preview-icon">🎓</span>
+                <span id="preview-title">Semester Command Center</span>
+              </div>
+
+              <div class="notion-props" id="preview-props"></div>
+
+              <div class="notion-callout" id="preview-callout"></div>
+
+              <div>
+                <div class="notion-db-title" id="preview-db-title">Active Database</div>
+                <table class="notion-table">
+                  <thead id="preview-table-head"></thead>
+                  <tbody id="preview-table-body"></tbody>
+                </table>
+              </div>
+
+              <div>
+                <div class="notion-db-title">Interactive Checklist</div>
+                <div class="notion-checklist" id="preview-checklist"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- All Categories Quick Directory -->
+        <div class="directory-grid" id="directory-grid"></div>
+      </div>
+    </section>
+
+    <!-- Notion Features Section -->
+    <section id="features" class="section section-border">
+      <div class="container">
+        <div class="section-header">
+          <span class="mono-label">02 / Notion Features</span>
+          <h2 class="section-title">Master the building blocks of Notion.</h2>
+          <p class="section-subtitle">
+            Every role system is powered by six core Notion primitives. Switch database views below to see how one dataset adapts to any workflow.
+          </p>
+        </div>
+
+        <!-- Interactive Database View Switcher -->
+        <div class="view-demo-card">
+          <div class="view-demo-bar">
+            <div class="view-demo-title">
+              <span class="mono-label">Database Demo</span>
+              <strong>One Database, Four Views</strong>
+            </div>
+            <div class="view-tabs" role="tablist" aria-label="Notion database views" id="view-tabs">
+              <button type="button" class="view-tab is-active" role="tab" aria-selected="true" data-view="table">Table</button>
+              <button type="button" class="view-tab" role="tab" aria-selected="false" data-view="board">Board</button>
+              <button type="button" class="view-tab" role="tab" aria-selected="false" data-view="calendar">Calendar</button>
+              <button type="button" class="view-tab" role="tab" aria-selected="false" data-view="gallery">Gallery</button>
+            </div>
+          </div>
+          <div class="view-demo-body" id="view-demo-body" aria-live="polite"></div>
+        </div>
+
+        <!-- 6 Core Notion Features Grid -->
+        <div class="features-grid">
+          <article class="feature-card">
+            <span class="feature-tag">/database</span>
+            <h3>Databases &amp; Properties</h3>
+            <p>Store structured items with Status, Select, Date, Person, and URL properties instead of burying info in plain text.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-tag">Relation + Rollup</span>
+            <h3>Relations &amp; Rollups</h3>
+            <p>Link Tasks to Projects, Exams to Courses, or Bugs to Sprints—then automatically roll up progress percentages.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-tag">Formulas 2.0</span>
+            <h3>Dynamic Formulas</h3>
+            <p>Compute spaced-repetition review dates, RICE prioritization scores, or GPA weights directly inside database rows.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-tag">/synced</span>
+            <h3>Synced Blocks</h3>
+            <p>Edit a navigation bar, sprint goal, or clinical checklist once and keep it updated across every linked page.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-tag">/template</span>
+            <h3>Database Templates</h3>
+            <p>Generate pre-formatted PRDs, ADRs, Cornell lecture notes, or patient case cards in a single click.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-tag">Cmd + K · /</span>
+            <h3>Slash Commands &amp; Quick Find</h3>
+            <p>Type <code>/toggle</code>, <code>/callout</code>, or <code>/code</code> without lifting your hands, and press <code>Cmd/Ctrl+K</code> to jump anywhere.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Pillar Method Section -->
+    <section id="method" class="section section-border">
+      <div class="container">
+        <div class="section-header">
+          <span class="mono-label">03 / The Minimalist Method</span>
+          <h2 class="section-title">Three layers. Zero clutter.</h2>
+          <p class="section-subtitle">
+            Great Notion workspaces aren't built with decorative widgets—they rely on a simple architecture that scales with your workload.
+          </p>
+        </div>
+
+        <div class="method-grid">
+          <article class="method-card">
+            <span class="method-num">01 / CAPTURE</span>
+            <h3>One Frictionless Inbox</h3>
+            <p>
+              Route lecture thoughts, clinical pearls, bug reports, and meeting action items into a single quick-capture database using <code class="mono-label">/template</code> buttons.
+            </p>
+          </article>
+          <article class="method-card">
+            <span class="method-num">02 / STRUCTURE</span>
+            <h3>Relations Over Folders</h3>
+            <p>
+              Connect tasks to projects, PRDs to sprints, and study cards to exam modules. Store data once and link it everywhere without duplicating effort.
+            </p>
+          </article>
+          <article class="method-card">
+            <span class="method-num">03 / EXECUTE</span>
+            <h3>Filtered Daily Views</h3>
+            <p>
+              Hide 95% of your workspace when working. Surface only today's focus—whether that's rounds, a sprint review, or an exam countdown.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gumroad Storefront Banner -->
+    <section id="templates" class="section section-border">
+      <div class="container">
+        <div class="gumroad-banner">
+          <div>
+            <span class="mono-label">04 / Ready-to-Use Systems</span>
+            <h2>Skip the setup. Duplicate &amp; start in 60 seconds.</h2>
+            <p>
+              Every role system featured on this site is packaged cleanly on Gumroad—complete with pre-wired relations, clean views, and zero bloat.
+            </p>
+            <a href="https://howtousenotion.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-accent">
+              Visit howtousenotion.gumroad.com ↗
+            </a>
+          </div>
+          <div class="gumroad-perks">
+            <div class="gumroad-perk">
+              <span>01</span>
+              <div>One-click duplicate into any free or paid Notion account</div>
+            </div>
+            <div class="gumroad-perk">
+              <span>02</span>
+              <div>Role-specific databases for students, medical, PMs &amp; engineers</div>
+            </div>
+            <div class="gumroad-perk">
+              <span>03</span>
+              <div>Minimalist, distraction-free layouts built for speed</div>
+            </div>
+            <div class="gumroad-perk">
+              <span>04</span>
+              <div>Lifetime template updates via Gumroad</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="mono-label">05 / Questions</span>
+          <h2 class="section-title">Frequently asked.</h2>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-question" aria-expanded="true">
+              <span>Do I need a paid Notion plan to use these workflows?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              No. Every system and template is designed to work seamlessly on Notion's free personal plan, including unlimited blocks, linked databases, and custom views.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>How do I get the templates from Gumroad?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              Visit <a href="https://howtousenotion.gumroad.com/" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; color: var(--accent);">howtousenotion.gumroad.com</a>, select the workspace built for your role, and click the Notion link provided after checkout to duplicate it straight into your workspace.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>What makes these different from generic all-in-one templates?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              Generic templates try to do everything and end up unused. Each system here is engineered around a specific craft—like spaced repetition for medical students or ADRs and postmortems for software engineers.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Can I customize the databases after duplicating?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              Yes. Once duplicated into your Notion account, you own 100% of the pages, properties, formulas, and views, and can adapt them to your exact workflow.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <img src="assets/favicon.svg" alt="" class="brand-mark" width="22" height="22">
+          <span>How to Use Notion</span>
+        </a>
+        <p class="footer-tagline">Structured clarity for every craft.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#roles">Roles</a>
+        <a href="#features">Features</a>
+        <a href="#method">Method</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://howtousenotion.gumroad.com/" target="_blank" rel="noopener noreferrer">
+          Gumroad Store ↗
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
 </html>
