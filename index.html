@@ -26,9 +26,9 @@
       <nav class="nav-links" aria-label="Primary navigation">
         <a href="#roles">Roles</a>
         <a href="#features">Notion Features</a>
-        <a href="#method">Method</a>
-        <a href="#templates">Templates</a>
-        <a href="#faq">FAQ</a>
+        <a href="notion-ai.html">Notion AI</a>
+        <a href="notion-calendar.html">Calendar</a>
+        <a href="notion-ecosystem.html">Ecosystem</a>
       </nav>
 
       <div class="header-actions">
@@ -48,9 +48,9 @@
     <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
       <a href="#roles">Roles</a>
       <a href="#features">Notion Features</a>
-      <a href="#method">Method</a>
-      <a href="#templates">Templates</a>
-      <a href="#faq">FAQ</a>
+      <a href="notion-ai.html">Notion AI</a>
+      <a href="notion-calendar.html">Calendar</a>
+      <a href="notion-ecosystem.html">Ecosystem</a>
       <a href="https://howtousenotion.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
         Get Templates on Gumroad ↗
       </a>
@@ -183,6 +183,18 @@
 
               <div class="role-workflows-title">Notion Primitives Used</div>
               <div class="role-blocks" id="role-blocks"></div>
+
+              <div class="role-workflows-title">Recommended Database Schema</div>
+              <div class="schema-list" id="role-schema"></div>
+
+              <div class="role-workflows-title">Copy-Ready Formula / Template</div>
+              <div class="snippet-box">
+                <div class="snippet-head">
+                  <span class="mono-label" id="role-snippet-label">Formula</span>
+                  <button type="button" class="copy-btn" id="copy-snippet-btn">Copy</button>
+                </div>
+                <pre class="snippet-code"><code id="role-snippet-code"></code></pre>
+              </div>
             </div>
 
             <div>
@@ -295,6 +307,85 @@
             <h3>Slash Commands &amp; Quick Find</h3>
             <p>Type <code>/toggle</code>, <code>/callout</code>, or <code>/code</code> without lifting your hands, and press <code>Cmd/Ctrl+K</code> to jump anywhere.</p>
           </article>
+        </div>
+
+        <!-- Keyboard Shortcuts & Slash Commands Reference -->
+        <div class="shortcuts-card">
+          <div class="shortcuts-head">
+            <div>
+              <span class="mono-label">Quick Reference</span>
+              <h3>Essential Notion Shortcuts &amp; Slash Commands</h3>
+            </div>
+            <span class="mono-label">Mac / Windows</span>
+          </div>
+          <div class="shortcuts-grid">
+            <div class="shortcut-row">
+              <code>Cmd / Ctrl + K</code>
+              <span>Quick Find — jump to any page or database instantly</span>
+            </div>
+            <div class="shortcut-row">
+              <code>/database</code>
+              <span>Create an inline or full-page structured database</span>
+            </div>
+            <div class="shortcut-row">
+              <code>/toggle</code>
+              <span>Collapse notes into active-recall or FAQ toggles</span>
+            </div>
+            <div class="shortcut-row">
+              <code>/callout</code>
+              <span>Highlight rules, clinical pearls, or warnings</span>
+            </div>
+            <div class="shortcut-row">
+              <code>[[Page Name</code>
+              <span>Link any existing Notion page inline without breaking flow</span>
+            </div>
+            <div class="shortcut-row">
+              <code>Cmd / Ctrl + Shift + L</code>
+              <span>Toggle Dark / Light mode across your workspace</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dedicated Notion Suite Deep-Dives -->
+    <section id="suite" class="section section-border">
+      <div class="container">
+        <div class="section-header">
+          <span class="mono-label">03 / Deep-Dive Guides</span>
+          <h2 class="section-title">Explore Notion AI, Calendar &amp; the full suite.</h2>
+          <p class="section-subtitle">
+            Dedicated guides covering Notion's newest AI, scheduling, and automation tools.
+          </p>
+        </div>
+
+        <div class="ecosystem-grid">
+          <a href="notion-ai.html" class="ecosystem-card">
+            <div>
+              <span class="feature-tag">Notion AI</span>
+              <h3>Search, Connectors &amp; Meeting Notes</h3>
+              <p>Enterprise Q&amp;A with cited sources, Slack/Drive/Jira/GitHub connectors, and automated meeting summaries.</p>
+            </div>
+            <span class="ecosystem-link">Read Notion AI Guide →</span>
+          </a>
+
+          <a href="notion-calendar.html" class="ecosystem-card">
+            <div>
+              <span class="feature-tag">Notion Calendar</span>
+              <h3>Time-Blocking &amp; Scheduling Links</h3>
+              <p>Sync Google, Apple iCloud, and Outlook alongside up to 20 Notion databases with built-in booking links.</p>
+            </div>
+            <span class="ecosystem-link">Read Calendar Guide →</span>
+          </a>
+
+          <a href="notion-ecosystem.html" class="ecosystem-card">
+            <div>
+              <span class="feature-tag">Notion Suite</span>
+              <h3>Forms, Charts, Sites, Mail &amp; Automations</h3>
+              <p>Collect responses with native Forms, visualize data with Charts, automate workflows, and publish Notion Sites.</p>
+            </div>
+            <span class="ecosystem-link">Explore Full Ecosystem →</span>
+          </a>
         </div>
       </div>
     </section>
@@ -420,6 +511,26 @@
               Yes. Once duplicated into your Notion account, you own 100% of the pages, properties, formulas, and views, and can adapt them to your exact workflow.
             </div>
           </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Should I organize Notion with nested folders or databases?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              Use databases with <strong>Relations</strong> and <strong>Filtered Views</strong> instead of deep nested folders. A single database lets you view the same items as a Table, Kanban Board, Calendar, or Gallery without duplicating pages.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Do these templates work on mobile and tablet?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              Yes. Every workspace is built with clean single-column callouts, compact property sets, and mobile-friendly list/board views so you can capture notes on the go from iOS, Android, or iPad.
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -439,8 +550,9 @@
       <div class="footer-links">
         <a href="#roles">Roles</a>
         <a href="#features">Features</a>
-        <a href="#method">Method</a>
-        <a href="#faq">FAQ</a>
+        <a href="notion-ai.html">Notion AI</a>
+        <a href="notion-calendar.html">Calendar</a>
+        <a href="notion-ecosystem.html">Ecosystem</a>
         <a href="https://howtousenotion.gumroad.com/" target="_blank" rel="noopener noreferrer">
           Gumroad Store ↗
         </a>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notion AI Guide — Enterprise Search, Connectors &amp; Meeting Notes | How to Use Notion</title>
+  <meta name="description" content="Learn how to use Notion AI: Enterprise Search & Q&A with citations, AI Connectors (Slack, Google Drive, Jira, GitHub), AI Meeting Notes, and role-specific prompts.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="How to Use Notion Home">
+        <img src="assets/favicon.svg" alt="" class="brand-mark" width="28" height="28">
+        <span>How to Use Notion</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html#roles">Roles</a>
+        <a href="index.html#features">Notion Features</a>
+        <a href="notion-ai.html" class="is-current">Notion AI</a>
+        <a href="notion-calendar.html">Calendar</a>
+        <a href="notion-ecosystem.html">Ecosystem</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://howtousenotion.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          Get Templates ↗
+        </a>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+      <a href="index.html#roles">Roles</a>
+      <a href="index.html#features">Notion Features</a>
+      <a href="notion-ai.html">Notion AI</a>
+      <a href="notion-calendar.html">Calendar</a>
+      <a href="notion-ecosystem.html">Ecosystem</a>
+      <a href="https://howtousenotion.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+        Get Templates on Gumroad ↗
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="subpage-hero">
+      <div class="container">
+        <div class="hero-eyebrow">
+          <span class="hero-dot" aria-hidden="true"></span>
+          <span class="mono-label">Notion AI Playbook</span>
+        </div>
+        <h1 class="hero-title">
+          Notion AI: Search, synthesize, and automate <em>with context</em>.
+        </h1>
+        <p class="hero-subtitle">
+          Unlike standalone chatbots, Notion AI works directly inside your workspace—and across connected apps like Slack, Google Drive, Jira, and GitHub—with cited answers and structured meeting notes.
+        </p>
+        <div class="hero-ctas">
+          <a href="https://howtousenotion.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            Get AI-Ready Templates ↗
+          </a>
+          <a href="#ai-capabilities" class="btn btn-secondary">
+            Explore Capabilities ↓
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="ai-capabilities" class="section section-border">
+      <div class="container">
+        <div class="section-header">
+          <span class="mono-label">01 / Core Notion AI Features</span>
+          <h2 class="section-title">Three pillars of Notion AI.</h2>
+        </div>
+
+        <div class="method-grid">
+          <article class="method-card">
+            <span class="method-num">01 / ENTERPRISE SEARCH &amp; Q&amp;A</span>
+            <h3>Cited Workspace Answers</h3>
+            <p>
+              Ask questions across your entire Notion workspace and connected tools at once. Notion AI synthesizes direct answers with clickable source citations, and lets you scope context using <code>@</code>-mentions for pages, teamspaces, or databases.
+            </p>
+          </article>
+
+          <article class="method-card">
+            <span class="method-num">02 / AI CONNECTORS</span>
+            <h3>Cross-App Knowledge</h3>
+            <p>
+              Index external knowledge without migrating files. Notion AI Connectors link directly to Slack, Google Drive, Microsoft Teams, SharePoint, OneDrive, Jira, and GitHub so Q&amp;A pulls from your team's real source of truth.
+            </p>
+          </article>
+
+          <article class="method-card">
+            <span class="method-num">03 / AI MEETING NOTES</span>
+            <h3>Structured Meeting Capture</h3>
+            <p>
+              Native AI meeting blocks (paired with Notion Calendar) transcribe conversations, label speakers, and generate an executive summary plus clear action items—customizable per meeting type.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-border">
+      <div class="container">
+        <div class="section-header">
+          <span class="mono-label">02 / Workflows &amp; Prompts</span>
+          <h2 class="section-title">How different roles use Notion AI.</h2>
+          <p class="section-subtitle">
+            Combine structured databases with AI Autofill properties and scoped Q&amp;A prompts.
+          </p>
+        </div>
+
+        <div class="info-grid-2">
+          <article class="info-card">
+            <span class="feature-tag">Students &amp; Medical</span>
+            <h3>Active Recall &amp; Lecture Synthesis</h3>
+            <p>Turn dense lecture transcripts or clinical rotation notes into structured study material without leaving your course hub.</p>
+            <ul class="info-list">
+              <li>Use AI Autofill to generate 3-bullet takeaways for every lecture row.</li>
+              <li>Convert raw notes into toggleable quiz questions for spaced repetition.</li>
+              <li>Scope Q&amp;A with <code>@Biology 210</code> to review weak topics before exams.</li>
+            </ul>
+          </article>
+
+          <article class="info-card">
+            <span class="feature-tag">Product Managers</span>
+            <h3>Research Synthesis &amp; PRD Drafting</h3>
+            <p>Distill customer interviews and Slack/Jira threads into prioritized product specs.</p>
+            <ul class="info-list">
+              <li>Summarize 10+ user interview pages into top recurring pain points.</li>
+              <li>Draft PRD problem statements and acceptance criteria from meeting notes.</li>
+              <li>Query Jira &amp; Slack via AI Connectors before writing release notes.</li>
+            </ul>
+          </article>
+
+          <article class="info-card">
+            <span class="feature-tag">Software Engineers</span>
+            <h3>RFC Review &amp; Incident Summaries</h3>
+            <p>Keep architecture docs, GitHub context, and postmortem timelines crystal clear.</p>
+            <ul class="info-list">
+              <li>Use AI Meeting Notes on incident bridges to extract timeline &amp; action items.</li>
+              <li>Search past ADRs and GitHub PRs together before proposing a new RFC.</li>
+              <li>Auto-populate TL;DR summaries on long engineering design docs.</li>
+            </ul>
+          </article>
+
+          <article class="info-card">
+            <span class="feature-tag">Professionals &amp; Creators</span>
+            <h3>Executive Briefs &amp; Repurposing</h3>
+            <p>Turn messy 1:1s and long-form drafts into clean, publishable outputs.</p>
+            <ul class="info-list">
+              <li>Set custom AI Meeting Notes instructions for client calls vs. internal 1:1s.</li>
+              <li>Extract quarterly wins from weekly logs to update your Career Brag-Doc.</li>
+              <li>Turn a research note into a newsletter outline and social hooks.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="gumroad-banner">
+          <div>
+            <span class="mono-label">AI-Ready Workspaces</span>
+            <h2>Start with a clean Notion architecture.</h2>
+            <p>
+              Notion AI works best when your databases and properties are structured cleanly. Duplicate our pre-built role systems from Gumroad in 60 seconds.
+            </p>
+            <a href="https://howtousenotion.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-accent">
+              Visit howtousenotion.gumroad.com ↗
+            </a>
+          </div>
+          <div class="gumroad-perks">
+            <div class="gumroad-perk"><span>01</span><div>Clean database schemas built for AI Q&amp;A &amp; Autofill</div></div>
+            <div class="gumroad-perk"><span>02</span><div>Pre-structured meeting &amp; research templates</div></div>
+            <div class="gumroad-perk"><span>03</span><div>Works on Notion Free, Plus, Business &amp; Enterprise</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <img src="assets/favicon.svg" alt="" class="brand-mark" width="22" height="22">
+          <span>How to Use Notion</span>
+        </a>
+        <p class="footer-tagline">Structured clarity for every craft.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html#roles">Roles</a>
+        <a href="notion-ai.html">Notion AI</a>
+        <a href="notion-calendar.html">Calendar</a>
+        <a href="notion-ecosystem.html">Ecosystem</a>
+        <a href="https://howtousenotion.gumroad.com/" target="_blank" rel="noopener noreferrer">Gumroad Store ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

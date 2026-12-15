@@ -20,6 +20,16 @@ const ROLES = {
       { title: 'GPA & Credit Calculator', text: 'Track semester grades and cumulative standing automatically.' }
     ],
     blocks: ['Linked Databases', 'Toggle Recall', 'Rollup Formulas', 'Calendar View'],
+    schema: [
+      ['Course', 'Relation'],
+      ['Confidence', 'Select'],
+      ['Last Reviewed', 'Date'],
+      ['Next Review', 'Formula']
+    ],
+    snippet: {
+      label: 'Spaced-Repetition Formula (Notion 2.0)',
+      code: 'let(days, prop("Confidence") == "Hard" ? 1 : prop("Confidence") == "Medium" ? 3 : 7, dateAdd(prop("Last Reviewed"), days, "days"))'
+    },
     preview: {
       breadcrumb: 'Workspace / Academic Hub',
       title: 'Fall Semester Command',
@@ -59,6 +69,16 @@ const ROLES = {
       { title: 'Quarterly OKR Tracker', text: 'Connect daily execution directly to measurable quarterly goals.' }
     ],
     blocks: ['Relations', 'Recurring Templates', 'Filtered Views', 'People Tags'],
+    schema: [
+      ['Goal / OKR', 'Relation'],
+      ['Meeting Date', 'Date'],
+      ['Owner', 'Person'],
+      ['Action Status', 'Status']
+    ],
+    snippet: {
+      label: '/template — Weekly 1:1 & Action Log',
+      code: '## Wins & Progress\n- [ ] ...\n## Blockers / Decisions Needed\n- ...\n## Action Items (Tagged @Owner)'
+    },
     preview: {
       breadcrumb: 'Workspace / Career & Ops',
       title: 'Weekly Executive Brief',
@@ -98,6 +118,16 @@ const ROLES = {
       { title: 'Shift & Call Schedule', text: 'Keep rotation blocks, duty hours, and evaluations cleanly organized.' }
     ],
     blocks: ['Organ-System Tags', 'Toggle Flashcards', 'Gallery Cards', 'Filtered Q-Bank'],
+    schema: [
+      ['Organ System', 'Multi-select'],
+      ['Rotation', 'Select'],
+      ['Mastery', 'Status'],
+      ['Q-Bank ID', 'Text']
+    ],
+    snippet: {
+      label: '/template — High-Yield Clinical Pearl',
+      code: '### Presentation\n- Chief complaint & key vitals\n### Differential & Workup\n> Confirm with ...\n### First-Line Management\n- Drug / Dose / Contraindication'
+    },
     preview: {
       breadcrumb: 'Workspace / Clinical Hub',
       title: 'Internal Medicine Rotation',
@@ -137,6 +167,16 @@ const ROLES = {
       { title: 'User Research Synthesis', text: 'Tag interview snippets and link customer pain points to roadmap bets.' }
     ],
     blocks: ['RICE Formulas', 'Timeline View', 'PRD Templates', 'Synced Blocks'],
+    schema: [
+      ['Reach', 'Number'],
+      ['Impact', 'Number'],
+      ['Confidence %', 'Number'],
+      ['RICE Score', 'Formula']
+    ],
+    snippet: {
+      label: 'RICE Prioritization Formula',
+      code: 'round((prop("Reach") * prop("Impact") * (prop("Confidence %") / 100)) / max(prop("Effort"), 1))'
+    },
     preview: {
       breadcrumb: 'Workspace / Product HQ',
       title: 'Q1 Product Roadmap & PRDs',
@@ -176,6 +216,16 @@ const ROLES = {
       { title: 'Code Review & System Checklists', text: 'Repeatable pre-merge and production-readiness gates.' }
     ],
     blocks: ['Code Blocks', 'ADR Templates', 'Status Properties', 'Relations'],
+    schema: [
+      ['ADR ID', 'Unique ID'],
+      ['Service', 'Relation'],
+      ['Decision State', 'Status'],
+      ['Reviewers', 'Person']
+    ],
+    snippet: {
+      label: '/template — Architecture Decision Record (ADR)',
+      code: '## Context\nWhat technical constraint are we solving?\n## Decision\nWe chose [Option A] over [Option B] because...\n## Consequences & Rollback\n- Trade-offs & migration plan'
+    },
     preview: {
       breadcrumb: 'Workspace / Engineering',
       title: 'Architecture & Reliability Hub',
@@ -215,6 +265,16 @@ const ROLES = {
       { title: 'Deployment & CLI Runbooks', text: 'Step-by-step server, DNS, and CI/CD recovery procedures.' }
     ],
     blocks: ['Syntax Code Blocks', 'Kanban Board', 'Tag Filters', 'Callout Warnings'],
+    schema: [
+      ['Language', 'Select'],
+      ['Project', 'Relation'],
+      ['Environment', 'Select'],
+      ['Shipped', 'Checkbox']
+    ],
+    snippet: {
+      label: '/template — 14-Day Indie Ship Checklist',
+      code: '- [ ] Core user flow working end-to-end\n- [ ] Error states & responsive layout tested\n- [ ] Custom domain / GitHub Pages verified\n- [ ] Changelog & Gumroad link live'
+    },
     preview: {
       breadcrumb: 'Workspace / Dev Vault',
       title: 'Builder & Snippet Command',
@@ -254,6 +314,16 @@ const ROLES = {
       { title: 'Conference & Peer-Review Log', text: 'Deadlines, abstracts, and reviewer response trackers.' }
     ],
     blocks: ['Comparison Tables', 'Relation Links', 'Status Pipelines', 'PDF Embeds'],
+    schema: [
+      ['DOI / URL', 'URL'],
+      ['Methodology', 'Select'],
+      ['Sample Size', 'Number'],
+      ['Manuscript', 'Relation']
+    ],
+    snippet: {
+      label: '/template — 3-Sentence Paper Synthesis',
+      code: '1. Research Question: ...\n2. Core Method & Sample (n=...): ...\n3. Key Finding & Limitation: ...'
+    },
     preview: {
       breadcrumb: 'Workspace / Research Lab',
       title: 'Literature & Manuscript Hub',
@@ -293,6 +363,16 @@ const ROLES = {
       { title: 'Invoice & Revenue Tracker', text: 'Roll up paid vs pending invoices per client and quarter.' }
     ],
     blocks: ['Calendar View', 'Shared Pages', 'Rollup Totals', 'Kanban Pipeline'],
+    schema: [
+      ['Client', 'Relation'],
+      ['Publish Date', 'Date'],
+      ['Channel', 'Select'],
+      ['Invoice Amount', 'Number']
+    ],
+    snippet: {
+      label: 'Overdue Invoice Alert Formula',
+      code: 'if(prop("Paid") == false and dateBetween(now(), prop("Due Date"), "days") > 0, "Overdue", "On Track")'
+    },
     preview: {
       breadcrumb: 'Workspace / Creator Studio',
       title: 'Content & Client Hub',
@@ -328,6 +408,10 @@ const roleHeadingEl = document.getElementById('role-heading');
 const roleSummaryEl = document.getElementById('role-summary');
 const roleWorkflowsEl = document.getElementById('role-workflows');
 const roleBlocksEl = document.getElementById('role-blocks');
+const roleSchemaEl = document.getElementById('role-schema');
+const roleSnippetLabelEl = document.getElementById('role-snippet-label');
+const roleSnippetCodeEl = document.getElementById('role-snippet-code');
+const copySnippetBtn = document.getElementById('copy-snippet-btn');
 const roleCtaEl = document.getElementById('role-cta');
 
 const previewBreadcrumbEl = document.getElementById('preview-breadcrumb');
@@ -374,6 +458,7 @@ function renderDirectory() {
  * Render the active role's detail panel and live Notion workspace preview.
  */
 function setActiveRole(roleKey, updateHash = false) {
+  if (!roleHeadingEl || !directoryGrid) return;
   const role = ROLES[roleKey];
   if (!role) return;
   activeRoleKey = roleKey;
@@ -415,6 +500,18 @@ function setActiveRole(roleKey, updateHash = false) {
   roleBlocksEl.innerHTML = role.blocks
     .map((block) => `<span class="block-chip">${block}</span>`)
     .join('');
+
+  if (roleSchemaEl && role.schema) {
+    roleSchemaEl.innerHTML = role.schema
+      .map(([name, type]) => `<span class="schema-pill">${name}<span>${type}</span></span>`)
+      .join('');
+  }
+
+  if (roleSnippetLabelEl && roleSnippetCodeEl && role.snippet) {
+    roleSnippetLabelEl.textContent = role.snippet.label;
+    roleSnippetCodeEl.textContent = role.snippet.code;
+    if (copySnippetBtn) copySnippetBtn.textContent = 'Copy';
+  }
 
   // Right Notion preview
   const p = role.preview;
@@ -481,6 +578,21 @@ function setActiveRole(roleKey, updateHash = false) {
   renderDirectory();
 }
 
+// Copy snippet button
+if (copySnippetBtn && roleSnippetCodeEl) {
+  copySnippetBtn.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(roleSnippetCodeEl.textContent);
+      copySnippetBtn.textContent = 'Copied ✓';
+      setTimeout(() => {
+        copySnippetBtn.textContent = 'Copy';
+      }, 1800);
+    } catch {
+      copySnippetBtn.textContent = 'Select & Copy';
+    }
+  });
+}
+
 // Role Tab listeners
 roleTabs.forEach((tab) => {
   tab.addEventListener('click', () => setActiveRole(tab.dataset.role, true));
@@ -496,9 +608,10 @@ heroSlashItems.forEach((item) => {
 
 // Keyboard '/' shortcut to jump to Role Explorer
 document.addEventListener('keydown', (e) => {
-  if (e.key === '/' && !['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) {
+  const rolesSection = document.getElementById('roles');
+  if (rolesSection && e.key === '/' && !['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) {
     e.preventDefault();
-    document.getElementById('roles').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    rolesSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 });
 
